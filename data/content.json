@@ -1,0 +1,1530 @@
+{
+ "meta": {
+  "title": "School Buddy",
+  "source": "congcong-school",
+  "sourceTitle": "聪聪学堂",
+  "sourceUrl": "https://github.com/wuwangzhang1216/congcong-school",
+  "license": "MIT",
+  "author": "wuwangzhang1216",
+  "generatedBy": "school-buddy/tools/extract_content.py"
+ },
+ "tracks": [
+  {
+   "id": "chinese",
+   "name": "语文",
+   "brief": "课文知识 · 字词句"
+  },
+  {
+   "id": "math",
+   "name": "数学",
+   "brief": "数与运算 · 图形 · 应用"
+  },
+  {
+   "id": "english",
+   "name": "英语",
+   "brief": "PEP 词汇 · 句型"
+  },
+  {
+   "id": "science",
+   "name": "科学",
+   "brief": "物质 · 生命 · 地球"
+  }
+ ],
+ "textbooks": [
+  {
+   "id": "chinese_g1上_0",
+   "track": "chinese",
+   "grade": 1,
+   "semester": "上",
+   "edition": "",
+   "title": "一年级上册",
+   "units": [
+    "chinese_g1上_0_u01",
+    "chinese_g1上_0_u02",
+    "chinese_g1上_0_u03",
+    "chinese_g1上_0_u04",
+    "chinese_g1上_0_u05",
+    "chinese_g1上_0_u06",
+    "chinese_g1上_0_u07",
+    "chinese_g1上_0_u08"
+   ]
+  },
+  {
+   "id": "chinese_g1下_1",
+   "track": "chinese",
+   "grade": 1,
+   "semester": "下",
+   "edition": "",
+   "title": "一年级下册",
+   "units": [
+    "chinese_g1下_1_u01",
+    "chinese_g1下_1_u02",
+    "chinese_g1下_1_u03",
+    "chinese_g1下_1_u04",
+    "chinese_g1下_1_u05",
+    "chinese_g1下_1_u06",
+    "chinese_g1下_1_u07",
+    "chinese_g1下_1_u08"
+   ]
+  },
+  {
+   "id": "chinese_g2上_2",
+   "track": "chinese",
+   "grade": 2,
+   "semester": "上",
+   "edition": "",
+   "title": "二年级上册",
+   "units": [
+    "chinese_g2上_2_u01",
+    "chinese_g2上_2_u02",
+    "chinese_g2上_2_u03",
+    "chinese_g2上_2_u04",
+    "chinese_g2上_2_u05",
+    "chinese_g2上_2_u06",
+    "chinese_g2上_2_u07",
+    "chinese_g2上_2_u08"
+   ]
+  },
+  {
+   "id": "chinese_g2上_3",
+   "track": "chinese",
+   "grade": 2,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·语文二年级上册",
+   "units": [
+    "chinese_g2上_3_u01",
+    "chinese_g2上_3_u02",
+    "chinese_g2上_3_u03",
+    "chinese_g2上_3_u04",
+    "chinese_g2上_3_u05",
+    "chinese_g2上_3_u06",
+    "chinese_g2上_3_u07",
+    "chinese_g2上_3_u08"
+   ]
+  },
+  {
+   "id": "chinese_g2下_4",
+   "track": "chinese",
+   "grade": 2,
+   "semester": "下",
+   "edition": "",
+   "title": "二年级下册",
+   "units": [
+    "chinese_g2下_4_u01",
+    "chinese_g2下_4_u02",
+    "chinese_g2下_4_u03",
+    "chinese_g2下_4_u04",
+    "chinese_g2下_4_u05",
+    "chinese_g2下_4_u06",
+    "chinese_g2下_4_u07",
+    "chinese_g2下_4_u08"
+   ]
+  },
+  {
+   "id": "chinese_g3上_5",
+   "track": "chinese",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "三年级上册",
+   "units": [
+    "chinese_g3上_5_u01",
+    "chinese_g3上_5_u02",
+    "chinese_g3上_5_u03",
+    "chinese_g3上_5_u04",
+    "chinese_g3上_5_u05",
+    "chinese_g3上_5_u06",
+    "chinese_g3上_5_u07",
+    "chinese_g3上_5_u08"
+   ]
+  },
+  {
+   "id": "chinese_g3上_6",
+   "track": "chinese",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·语文三年级上册",
+   "units": [
+    "chinese_g3上_6_u01",
+    "chinese_g3上_6_u02",
+    "chinese_g3上_6_u03",
+    "chinese_g3上_6_u04",
+    "chinese_g3上_6_u05",
+    "chinese_g3上_6_u06",
+    "chinese_g3上_6_u07",
+    "chinese_g3上_6_u08"
+   ]
+  },
+  {
+   "id": "chinese_g3下_7",
+   "track": "chinese",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "三年级下册",
+   "units": [
+    "chinese_g3下_7_u01",
+    "chinese_g3下_7_u02",
+    "chinese_g3下_7_u03",
+    "chinese_g3下_7_u04",
+    "chinese_g3下_7_u05",
+    "chinese_g3下_7_u06",
+    "chinese_g3下_7_u07",
+    "chinese_g3下_7_u08"
+   ]
+  },
+  {
+   "id": "chinese_g4上_8",
+   "track": "chinese",
+   "grade": 4,
+   "semester": "上",
+   "edition": "",
+   "title": "四年级上册",
+   "units": [
+    "chinese_g4上_8_u01",
+    "chinese_g4上_8_u02",
+    "chinese_g4上_8_u03",
+    "chinese_g4上_8_u04",
+    "chinese_g4上_8_u05",
+    "chinese_g4上_8_u06",
+    "chinese_g4上_8_u07",
+    "chinese_g4上_8_u08"
+   ]
+  },
+  {
+   "id": "chinese_g4下_9",
+   "track": "chinese",
+   "grade": 4,
+   "semester": "下",
+   "edition": "",
+   "title": "四年级下册",
+   "units": [
+    "chinese_g4下_9_u01",
+    "chinese_g4下_9_u02",
+    "chinese_g4下_9_u03",
+    "chinese_g4下_9_u04",
+    "chinese_g4下_9_u05",
+    "chinese_g4下_9_u06",
+    "chinese_g4下_9_u07",
+    "chinese_g4下_9_u08"
+   ]
+  },
+  {
+   "id": "chinese_g5上_10",
+   "track": "chinese",
+   "grade": 5,
+   "semester": "上",
+   "edition": "",
+   "title": "五年级上册",
+   "units": [
+    "chinese_g5上_10_u01",
+    "chinese_g5上_10_u02",
+    "chinese_g5上_10_u03",
+    "chinese_g5上_10_u04",
+    "chinese_g5上_10_u05",
+    "chinese_g5上_10_u06",
+    "chinese_g5上_10_u07",
+    "chinese_g5上_10_u08"
+   ]
+  },
+  {
+   "id": "chinese_g5上_11",
+   "track": "chinese",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·语文五年级上册",
+   "units": [
+    "chinese_g5上_11_u01",
+    "chinese_g5上_11_u02",
+    "chinese_g5上_11_u03",
+    "chinese_g5上_11_u04",
+    "chinese_g5上_11_u05",
+    "chinese_g5上_11_u06",
+    "chinese_g5上_11_u07",
+    "chinese_g5上_11_u08"
+   ]
+  },
+  {
+   "id": "chinese_g5下_12",
+   "track": "chinese",
+   "grade": 5,
+   "semester": "下",
+   "edition": "",
+   "title": "五年级下册",
+   "units": [
+    "chinese_g5下_12_u01",
+    "chinese_g5下_12_u02",
+    "chinese_g5下_12_u03",
+    "chinese_g5下_12_u04",
+    "chinese_g5下_12_u05",
+    "chinese_g5下_12_u06",
+    "chinese_g5下_12_u07",
+    "chinese_g5下_12_u08"
+   ]
+  },
+  {
+   "id": "chinese_g6上_13",
+   "track": "chinese",
+   "grade": 6,
+   "semester": "上",
+   "edition": "",
+   "title": "六年级上册",
+   "units": [
+    "chinese_g6上_13_u01",
+    "chinese_g6上_13_u02",
+    "chinese_g6上_13_u03",
+    "chinese_g6上_13_u04",
+    "chinese_g6上_13_u05",
+    "chinese_g6上_13_u06",
+    "chinese_g6上_13_u07",
+    "chinese_g6上_13_u08"
+   ]
+  },
+  {
+   "id": "chinese_g6下_14",
+   "track": "chinese",
+   "grade": 6,
+   "semester": "下",
+   "edition": "",
+   "title": "六年级下册",
+   "units": [
+    "chinese_g6下_14_u01",
+    "chinese_g6下_14_u02",
+    "chinese_g6下_14_u03",
+    "chinese_g6下_14_u04",
+    "chinese_g6下_14_u05",
+    "chinese_g6下_14_u06"
+   ]
+  },
+  {
+   "id": "math_g1上_0",
+   "track": "math",
+   "grade": 1,
+   "semester": "上",
+   "edition": "",
+   "title": "一年级上册",
+   "units": [
+    "math_g1上_0_u01",
+    "math_g1上_0_u02",
+    "math_g1上_0_u03",
+    "math_g1上_0_u04",
+    "math_g1上_0_u05",
+    "math_g1上_0_u06",
+    "math_g1上_0_u07",
+    "math_g1上_0_u08",
+    "math_g1上_0_u09"
+   ]
+  },
+  {
+   "id": "math_g1上_1",
+   "track": "math",
+   "grade": 1,
+   "semester": "上",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学一年级上册",
+   "units": [
+    "math_g1上_1_u101",
+    "math_g1上_1_u01",
+    "math_g1上_1_u02",
+    "math_g1上_1_u03",
+    "math_g1上_1_u04",
+    "math_g1上_1_u05",
+    "math_g1上_1_u06"
+   ]
+  },
+  {
+   "id": "math_g1上_2",
+   "track": "math",
+   "grade": 1,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g1上_2_u101",
+    "math_g1上_2_u01",
+    "math_g1上_2_u102",
+    "math_g1上_2_u02",
+    "math_g1上_2_u03",
+    "math_g1上_2_u04",
+    "math_g1上_2_u103",
+    "math_g1上_2_u05",
+    "math_g1上_2_u104",
+    "math_g1上_2_u06",
+    "math_g1上_2_u105",
+    "math_g1上_2_u07",
+    "math_g1上_2_u08"
+   ]
+  },
+  {
+   "id": "math_g1下_3",
+   "track": "math",
+   "grade": 1,
+   "semester": "下",
+   "edition": "",
+   "title": "一年级下册",
+   "units": [
+    "math_g1下_3_u01",
+    "math_g1下_3_u02",
+    "math_g1下_3_u03",
+    "math_g1下_3_u04",
+    "math_g1下_3_u05",
+    "math_g1下_3_u06",
+    "math_g1下_3_u07",
+    "math_g1下_3_u08"
+   ]
+  },
+  {
+   "id": "math_g1下_4",
+   "track": "math",
+   "grade": 1,
+   "semester": "下",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学一年级下册",
+   "units": [
+    "math_g1下_4_u01",
+    "math_g1下_4_u02",
+    "math_g1下_4_u03",
+    "math_g1下_4_u04",
+    "math_g1下_4_u05",
+    "math_g1下_4_u06",
+    "math_g1下_4_u101",
+    "math_g1下_4_u07"
+   ]
+  },
+  {
+   "id": "math_g1下_5",
+   "track": "math",
+   "grade": 1,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g1下_5_u01",
+    "math_g1下_5_u02",
+    "math_g1下_5_u101",
+    "math_g1下_5_u03",
+    "math_g1下_5_u102",
+    "math_g1下_5_u04",
+    "math_g1下_5_u05",
+    "math_g1下_5_u06",
+    "math_g1下_5_u103",
+    "math_g1下_5_u07",
+    "math_g1下_5_u08",
+    "math_g1下_5_u104",
+    "math_g1下_5_u09",
+    "math_g1下_5_u10"
+   ]
+  },
+  {
+   "id": "math_g2上_6",
+   "track": "math",
+   "grade": 2,
+   "semester": "上",
+   "edition": "",
+   "title": "二年级上册",
+   "units": [
+    "math_g2上_6_u01",
+    "math_g2上_6_u02",
+    "math_g2上_6_u03",
+    "math_g2上_6_u04",
+    "math_g2上_6_u05",
+    "math_g2上_6_u06",
+    "math_g2上_6_u07",
+    "math_g2上_6_u08",
+    "math_g2上_6_u09"
+   ]
+  },
+  {
+   "id": "math_g2上_7",
+   "track": "math",
+   "grade": 2,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "人教版小学数学二年级上册",
+   "units": [
+    "math_g2上_7_u01",
+    "math_g2上_7_u02",
+    "math_g2上_7_u03",
+    "math_g2上_7_u101",
+    "math_g2上_7_u04",
+    "math_g2上_7_u102",
+    "math_g2上_7_u05",
+    "math_g2上_7_u06"
+   ]
+  },
+  {
+   "id": "math_g2上_8",
+   "track": "math",
+   "grade": 2,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g2上_8_u01",
+    "math_g2上_8_u02",
+    "math_g2上_8_u101",
+    "math_g2上_8_u03",
+    "math_g2上_8_u102",
+    "math_g2上_8_u04",
+    "math_g2上_8_u05",
+    "math_g2上_8_u103",
+    "math_g2上_8_u06",
+    "math_g2上_8_u07",
+    "math_g2上_8_u08",
+    "math_g2上_8_u104",
+    "math_g2上_8_u09",
+    "math_g2上_8_u10"
+   ]
+  },
+  {
+   "id": "math_g2下_9",
+   "track": "math",
+   "grade": 2,
+   "semester": "下",
+   "edition": "",
+   "title": "二年级下册",
+   "units": [
+    "math_g2下_9_u01",
+    "math_g2下_9_u02",
+    "math_g2下_9_u03",
+    "math_g2下_9_u04",
+    "math_g2下_9_u05",
+    "math_g2下_9_u06",
+    "math_g2下_9_u07",
+    "math_g2下_9_u08",
+    "math_g2下_9_u09",
+    "math_g2下_9_u10"
+   ]
+  },
+  {
+   "id": "math_g2下_10",
+   "track": "math",
+   "grade": 2,
+   "semester": "下",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学二年级下册",
+   "units": [
+    "math_g2下_10_u101",
+    "math_g2下_10_u01",
+    "math_g2下_10_u02",
+    "math_g2下_10_u03",
+    "math_g2下_10_u04",
+    "math_g2下_10_u102",
+    "math_g2下_10_u05"
+   ]
+  },
+  {
+   "id": "math_g2下_11",
+   "track": "math",
+   "grade": 2,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g2下_11_u01",
+    "math_g2下_11_u02",
+    "math_g2下_11_u101",
+    "math_g2下_11_u03",
+    "math_g2下_11_u04",
+    "math_g2下_11_u05",
+    "math_g2下_11_u06",
+    "math_g2下_11_u102",
+    "math_g2下_11_u07",
+    "math_g2下_11_u103",
+    "math_g2下_11_u08",
+    "math_g2下_11_u09",
+    "math_g2下_11_u104",
+    "math_g2下_11_u10"
+   ]
+  },
+  {
+   "id": "math_g3上_12",
+   "track": "math",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "三年级上册",
+   "units": [
+    "math_g3上_12_u01",
+    "math_g3上_12_u02",
+    "math_g3上_12_u03",
+    "math_g3上_12_u04",
+    "math_g3上_12_u05",
+    "math_g3上_12_u06",
+    "math_g3上_12_u07",
+    "math_g3上_12_u08",
+    "math_g3上_12_u09",
+    "math_g3上_12_u10"
+   ]
+  },
+  {
+   "id": "math_g3上_13",
+   "track": "math",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学三年级上册",
+   "units": [
+    "math_g3上_13_u01",
+    "math_g3上_13_u02",
+    "math_g3上_13_u03",
+    "math_g3上_13_u101",
+    "math_g3上_13_u04",
+    "math_g3上_13_u102",
+    "math_g3上_13_u05",
+    "math_g3上_13_u06",
+    "math_g3上_13_u07"
+   ]
+  },
+  {
+   "id": "math_g3上_14",
+   "track": "math",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学三年级上册",
+   "units": [
+    "math_g3上_14_u01",
+    "math_g3上_14_u02",
+    "math_g3上_14_u101",
+    "math_g3上_14_u03",
+    "math_g3上_14_u04",
+    "math_g3上_14_u05",
+    "math_g3上_14_u06",
+    "math_g3上_14_u07",
+    "math_g3上_14_u08",
+    "math_g3上_14_u102",
+    "math_g3上_14_u09",
+    "math_g3上_14_u103",
+    "math_g3上_14_u10",
+    "math_g3上_14_u11",
+    "math_g3上_14_u104"
+   ]
+  },
+  {
+   "id": "math_g3下_15",
+   "track": "math",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "三年级下册",
+   "units": [
+    "math_g3下_15_u01",
+    "math_g3下_15_u02",
+    "math_g3下_15_u03",
+    "math_g3下_15_u04",
+    "math_g3下_15_u05",
+    "math_g3下_15_u06",
+    "math_g3下_15_u07",
+    "math_g3下_15_u08",
+    "math_g3下_15_u09"
+   ]
+  },
+  {
+   "id": "math_g3下_16",
+   "track": "math",
+   "grade": 3,
+   "semester": "下",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·数学三年级下册",
+   "units": [
+    "math_g3下_16_u01",
+    "math_g3下_16_u02",
+    "math_g3下_16_u03",
+    "math_g3下_16_u04",
+    "math_g3下_16_u05",
+    "math_g3下_16_u101",
+    "math_g3下_16_u06",
+    "math_g3下_16_u07"
+   ]
+  },
+  {
+   "id": "math_g3下_17",
+   "track": "math",
+   "grade": 3,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g3下_17_u01",
+    "math_g3下_17_u02",
+    "math_g3下_17_u03",
+    "math_g3下_17_u04",
+    "math_g3下_17_u05",
+    "math_g3下_17_u06",
+    "math_g3下_17_u101",
+    "math_g3下_17_u07",
+    "math_g3下_17_u08",
+    "math_g3下_17_u09",
+    "math_g3下_17_u10",
+    "math_g3下_17_u102",
+    "math_g3下_17_u11",
+    "math_g3下_17_u103",
+    "math_g3下_17_u104"
+   ]
+  },
+  {
+   "id": "math_g4上_18",
+   "track": "math",
+   "grade": 4,
+   "semester": "上",
+   "edition": "",
+   "title": "四年级上册",
+   "units": [
+    "math_g4上_18_u01",
+    "math_g4上_18_u02",
+    "math_g4上_18_u03",
+    "math_g4上_18_u04",
+    "math_g4上_18_u05",
+    "math_g4上_18_u06",
+    "math_g4上_18_u07",
+    "math_g4上_18_u08",
+    "math_g4上_18_u09"
+   ]
+  },
+  {
+   "id": "math_g4上_19",
+   "track": "math",
+   "grade": 4,
+   "semester": "上",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学四年级上册",
+   "units": [
+    "math_g4上_19_u01",
+    "math_g4上_19_u101",
+    "math_g4上_19_u02",
+    "math_g4上_19_u03",
+    "math_g4上_19_u04",
+    "math_g4上_19_u05",
+    "math_g4上_19_u06",
+    "math_g4上_19_u102",
+    "math_g4上_19_u07"
+   ]
+  },
+  {
+   "id": "math_g4上_20",
+   "track": "math",
+   "grade": 4,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学四年级上册",
+   "units": [
+    "math_g4上_20_u01",
+    "math_g4上_20_u02",
+    "math_g4上_20_u03",
+    "math_g4上_20_u04",
+    "math_g4上_20_u101",
+    "math_g4上_20_u05",
+    "math_g4上_20_u06",
+    "math_g4上_20_u07",
+    "math_g4上_20_u102",
+    "math_g4上_20_u08",
+    "math_g4上_20_u09",
+    "math_g4上_20_u103",
+    "math_g4上_20_u10",
+    "math_g4上_20_u104"
+   ]
+  },
+  {
+   "id": "math_g4下_21",
+   "track": "math",
+   "grade": 4,
+   "semester": "下",
+   "edition": "",
+   "title": "四年级下册",
+   "units": [
+    "math_g4下_21_u01",
+    "math_g4下_21_u02",
+    "math_g4下_21_u03",
+    "math_g4下_21_u04",
+    "math_g4下_21_u05",
+    "math_g4下_21_u06",
+    "math_g4下_21_u07",
+    "math_g4下_21_u08",
+    "math_g4下_21_u09",
+    "math_g4下_21_u10"
+   ]
+  },
+  {
+   "id": "math_g4下_22",
+   "track": "math",
+   "grade": 4,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g4下_22_u01",
+    "math_g4下_22_u02",
+    "math_g4下_22_u101",
+    "math_g4下_22_u03",
+    "math_g4下_22_u04",
+    "math_g4下_22_u05",
+    "math_g4下_22_u06",
+    "math_g4下_22_u07",
+    "math_g4下_22_u102",
+    "math_g4下_22_u08",
+    "math_g4下_22_u103",
+    "math_g4下_22_u104"
+   ]
+  },
+  {
+   "id": "math_g5上_23",
+   "track": "math",
+   "grade": 5,
+   "semester": "上",
+   "edition": "",
+   "title": "五年级上册",
+   "units": [
+    "math_g5上_23_u01",
+    "math_g5上_23_u02",
+    "math_g5上_23_u03",
+    "math_g5上_23_u04",
+    "math_g5上_23_u05",
+    "math_g5上_23_u06",
+    "math_g5上_23_u07",
+    "math_g5上_23_u08"
+   ]
+  },
+  {
+   "id": "math_g5上_24",
+   "track": "math",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学五年级上册",
+   "units": [
+    "math_g5上_24_u01",
+    "math_g5上_24_u02",
+    "math_g5上_24_u03",
+    "math_g5上_24_u04",
+    "math_g5上_24_u05",
+    "math_g5上_24_u06",
+    "math_g5上_24_u101",
+    "math_g5上_24_u07",
+    "math_g5上_24_u08"
+   ]
+  },
+  {
+   "id": "math_g5上_25",
+   "track": "math",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g5上_25_u01",
+    "math_g5上_25_u02",
+    "math_g5上_25_u03",
+    "math_g5上_25_u101",
+    "math_g5上_25_u04",
+    "math_g5上_25_u05",
+    "math_g5上_25_u06",
+    "math_g5上_25_u07",
+    "math_g5上_25_u102",
+    "math_g5上_25_u08",
+    "math_g5上_25_u09",
+    "math_g5上_25_u103",
+    "math_g5上_25_u104"
+   ]
+  },
+  {
+   "id": "math_g5下_26",
+   "track": "math",
+   "grade": 5,
+   "semester": "下",
+   "edition": "",
+   "title": "五年级下册",
+   "units": [
+    "math_g5下_26_u01",
+    "math_g5下_26_u02",
+    "math_g5下_26_u03",
+    "math_g5下_26_u04",
+    "math_g5下_26_u05",
+    "math_g5下_26_u06",
+    "math_g5下_26_u07",
+    "math_g5下_26_u08",
+    "math_g5下_26_u09"
+   ]
+  },
+  {
+   "id": "math_g5下_27",
+   "track": "math",
+   "grade": 5,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·数学",
+   "units": [
+    "math_g5下_27_u01",
+    "math_g5下_27_u02",
+    "math_g5下_27_u101",
+    "math_g5下_27_u03",
+    "math_g5下_27_u04",
+    "math_g5下_27_u102",
+    "math_g5下_27_u05",
+    "math_g5下_27_u06",
+    "math_g5下_27_u103",
+    "math_g5下_27_u07",
+    "math_g5下_27_u104"
+   ]
+  },
+  {
+   "id": "math_g6上_28",
+   "track": "math",
+   "grade": 6,
+   "semester": "上",
+   "edition": "",
+   "title": "六年级上册",
+   "units": [
+    "math_g6上_28_u01",
+    "math_g6上_28_u02",
+    "math_g6上_28_u03",
+    "math_g6上_28_u04",
+    "math_g6上_28_u05",
+    "math_g6上_28_u06",
+    "math_g6上_28_u07",
+    "math_g6上_28_u08",
+    "math_g6上_28_u09"
+   ]
+  },
+  {
+   "id": "math_g6上_29",
+   "track": "math",
+   "grade": 6,
+   "semester": "上",
+   "edition": "（2022课标修订版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书 · 数学六年级上册",
+   "units": [
+    "math_g6上_29_u01",
+    "math_g6上_29_u02",
+    "math_g6上_29_u03",
+    "math_g6上_29_u101",
+    "math_g6上_29_u04",
+    "math_g6上_29_u102",
+    "math_g6上_29_u05",
+    "math_g6上_29_u103",
+    "math_g6上_29_u06"
+   ]
+  },
+  {
+   "id": "math_g6下_30",
+   "track": "math",
+   "grade": 6,
+   "semester": "下",
+   "edition": "",
+   "title": "六年级下册",
+   "units": [
+    "math_g6下_30_u01",
+    "math_g6下_30_u02",
+    "math_g6下_30_u03",
+    "math_g6下_30_u04",
+    "math_g6下_30_u05",
+    "math_g6下_30_u06"
+   ]
+  },
+  {
+   "id": "english_g3上_0",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "三年级上册",
+   "units": [
+    "english_g3上_0_u01",
+    "english_g3上_0_u02",
+    "english_g3上_0_u03",
+    "english_g3上_0_u04",
+    "english_g3上_0_u05",
+    "english_g3上_0_u06"
+   ]
+  },
+  {
+   "id": "english_g3上_1",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "五年级上册",
+   "units": [
+    "english_g3上_1_u01",
+    "english_g3上_1_u02",
+    "english_g3上_1_u03",
+    "english_g3上_1_u04",
+    "english_g3上_1_u05",
+    "english_g3上_1_u06"
+   ]
+  },
+  {
+   "id": "english_g3上_2",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "六年级上册",
+   "units": [
+    "english_g3上_2_u01",
+    "english_g3上_2_u02",
+    "english_g3上_2_u03",
+    "english_g3上_2_u04",
+    "english_g3上_2_u05",
+    "english_g3上_2_u06",
+    "english_g3上_2_u07"
+   ]
+  },
+  {
+   "id": "english_g3上_3",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "四年级上册",
+   "units": [
+    "english_g3上_3_u01",
+    "english_g3上_3_u02",
+    "english_g3上_3_u03",
+    "english_g3上_3_u04",
+    "english_g3上_3_u05",
+    "english_g3上_3_u06"
+   ]
+  },
+  {
+   "id": "english_g3上_4",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书•英语 三年级上册",
+   "units": [
+    "english_g3上_4_u01",
+    "english_g3上_4_u02",
+    "english_g3上_4_u03",
+    "english_g3上_4_u04",
+    "english_g3上_4_u05",
+    "english_g3上_4_u06",
+    "english_g3上_4_u07"
+   ]
+  },
+  {
+   "id": "english_g3上_5",
+   "track": "english",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·英语（三年级起点）三年级 上册",
+   "units": [
+    "english_g3上_5_u01",
+    "english_g3上_5_u02",
+    "english_g3上_5_u03",
+    "english_g3上_5_u04",
+    "english_g3上_5_u05",
+    "english_g3上_5_u06",
+    "english_g3上_5_u07",
+    "english_g3上_5_u08"
+   ]
+  },
+  {
+   "id": "english_g3下_6",
+   "track": "english",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "三年级下册",
+   "units": [
+    "english_g3下_6_u01",
+    "english_g3下_6_u02",
+    "english_g3下_6_u03",
+    "english_g3下_6_u04",
+    "english_g3下_6_u05",
+    "english_g3下_6_u06"
+   ]
+  },
+  {
+   "id": "english_g3下_7",
+   "track": "english",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "五年级下册",
+   "units": [
+    "english_g3下_7_u01",
+    "english_g3下_7_u02",
+    "english_g3下_7_u03",
+    "english_g3下_7_u04",
+    "english_g3下_7_u05",
+    "english_g3下_7_u06"
+   ]
+  },
+  {
+   "id": "english_g3下_8",
+   "track": "english",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "六年级下册",
+   "units": [
+    "english_g3下_8_u01",
+    "english_g3下_8_u02",
+    "english_g3下_8_u03",
+    "english_g3下_8_u04",
+    "english_g3下_8_u05"
+   ]
+  },
+  {
+   "id": "english_g3下_9",
+   "track": "english",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "四年级下册",
+   "units": [
+    "english_g3下_9_u01",
+    "english_g3下_9_u02",
+    "english_g3下_9_u03",
+    "english_g3下_9_u04",
+    "english_g3下_9_u05",
+    "english_g3下_9_u06"
+   ]
+  },
+  {
+   "id": "english_g3下_10",
+   "track": "english",
+   "grade": 3,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·英语（三年级起点）三年级下册",
+   "units": [
+    "english_g3下_10_u01",
+    "english_g3下_10_u02",
+    "english_g3下_10_u03",
+    "english_g3下_10_u04",
+    "english_g3下_10_u05",
+    "english_g3下_10_u06",
+    "english_g3下_10_u07"
+   ]
+  },
+  {
+   "id": "english_g4上_11",
+   "track": "english",
+   "grade": 4,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）英语（三年级起点）四年级 上册",
+   "units": [
+    "english_g4上_11_u01",
+    "english_g4上_11_u02",
+    "english_g4上_11_u03",
+    "english_g4上_11_u04",
+    "english_g4上_11_u05",
+    "english_g4上_11_u06",
+    "english_g4上_11_u07",
+    "english_g4上_11_u08"
+   ]
+  },
+  {
+   "id": "english_g4下_12",
+   "track": "english",
+   "grade": 4,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·英语（三年级起点）四年级下册",
+   "units": [
+    "english_g4下_12_u01",
+    "english_g4下_12_u02",
+    "english_g4下_12_u03",
+    "english_g4下_12_u04",
+    "english_g4下_12_u05",
+    "english_g4下_12_u06",
+    "english_g4下_12_u07"
+   ]
+  },
+  {
+   "id": "english_g5上_13",
+   "track": "english",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·英语 五年级上册",
+   "units": [
+    "english_g5上_13_u01",
+    "english_g5上_13_u02",
+    "english_g5上_13_u03",
+    "english_g5上_13_u101",
+    "english_g5上_13_u04",
+    "english_g5上_13_u05",
+    "english_g5上_13_u06",
+    "english_g5上_13_u102"
+   ]
+  },
+  {
+   "id": "english_g5上_14",
+   "track": "english",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·英语（三年级起点）五年级上册",
+   "units": [
+    "english_g5上_14_u01",
+    "english_g5上_14_u02",
+    "english_g5上_14_u03",
+    "english_g5上_14_u04",
+    "english_g5上_14_u05",
+    "english_g5上_14_u06",
+    "english_g5上_14_u07",
+    "english_g5上_14_u08"
+   ]
+  },
+  {
+   "id": "english_g5下_15",
+   "track": "english",
+   "grade": 5,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·英语（三年级起点）五年级下册",
+   "units": [
+    "english_g5下_15_u01",
+    "english_g5下_15_u02",
+    "english_g5下_15_u03",
+    "english_g5下_15_u04",
+    "english_g5下_15_u05",
+    "english_g5下_15_u06",
+    "english_g5下_15_u07"
+   ]
+  },
+  {
+   "id": "science_g1上_0",
+   "track": "science",
+   "grade": 1,
+   "semester": "上",
+   "edition": "",
+   "title": "一年级上册",
+   "units": [
+    "science_g1上_0_u01",
+    "science_g1上_0_u02",
+    "science_g1上_0_u03"
+   ]
+  },
+  {
+   "id": "science_g1上_1",
+   "track": "science",
+   "grade": 1,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学一年级上册",
+   "units": [
+    "science_g1上_1_u01",
+    "science_g1上_1_u02",
+    "science_g1上_1_u03",
+    "science_g1上_1_u04",
+    "science_g1上_1_u05"
+   ]
+  },
+  {
+   "id": "science_g1下_2",
+   "track": "science",
+   "grade": 1,
+   "semester": "下",
+   "edition": "",
+   "title": "一年级下册",
+   "units": [
+    "science_g1下_2_u01",
+    "science_g1下_2_u02"
+   ]
+  },
+  {
+   "id": "science_g1下_3",
+   "track": "science",
+   "grade": 1,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学一年级下册",
+   "units": [
+    "science_g1下_3_u01",
+    "science_g1下_3_u02",
+    "science_g1下_3_u03",
+    "science_g1下_3_u04",
+    "science_g1下_3_u05"
+   ]
+  },
+  {
+   "id": "science_g2上_4",
+   "track": "science",
+   "grade": 2,
+   "semester": "上",
+   "edition": "",
+   "title": "二年级上册",
+   "units": [
+    "science_g2上_4_u01",
+    "science_g2上_4_u02"
+   ]
+  },
+  {
+   "id": "science_g2上_5",
+   "track": "science",
+   "grade": 2,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "科学（五·四学制）",
+   "units": [
+    "science_g2上_5_u01",
+    "science_g2上_5_u02",
+    "science_g2上_5_u03",
+    "science_g2上_5_u04",
+    "science_g2上_5_u05"
+   ]
+  },
+  {
+   "id": "science_g2下_6",
+   "track": "science",
+   "grade": 2,
+   "semester": "下",
+   "edition": "",
+   "title": "二年级下册",
+   "units": [
+    "science_g2下_6_u01",
+    "science_g2下_6_u02"
+   ]
+  },
+  {
+   "id": "science_g2下_7",
+   "track": "science",
+   "grade": 2,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学二年级下册",
+   "units": [
+    "science_g2下_7_u01",
+    "science_g2下_7_u02",
+    "science_g2下_7_u03",
+    "science_g2下_7_u04",
+    "science_g2下_7_u05"
+   ]
+  },
+  {
+   "id": "science_g3上_8",
+   "track": "science",
+   "grade": 3,
+   "semester": "上",
+   "edition": "",
+   "title": "三年级上册",
+   "units": [
+    "science_g3上_8_u01",
+    "science_g3上_8_u02",
+    "science_g3上_8_u03"
+   ]
+  },
+  {
+   "id": "science_g3上_9",
+   "track": "science",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（2026秋版）",
+   "title": "（根据2022年版课程标准修订）义务教育教科书·科学三年级上册",
+   "units": [
+    "science_g3上_9_u01",
+    "science_g3上_9_u02",
+    "science_g3上_9_u03"
+   ]
+  },
+  {
+   "id": "science_g3上_10",
+   "track": "science",
+   "grade": 3,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学三年级上册",
+   "units": [
+    "science_g3上_10_u01",
+    "science_g3上_10_u02",
+    "science_g3上_10_u03",
+    "science_g3上_10_u04",
+    "science_g3上_10_u05",
+    "science_g3上_10_u06",
+    "science_g3上_10_u07"
+   ]
+  },
+  {
+   "id": "science_g3下_11",
+   "track": "science",
+   "grade": 3,
+   "semester": "下",
+   "edition": "",
+   "title": "三年级下册",
+   "units": [
+    "science_g3下_11_u01",
+    "science_g3下_11_u02",
+    "science_g3下_11_u03"
+   ]
+  },
+  {
+   "id": "science_g3下_12",
+   "track": "science",
+   "grade": 3,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学三年级下册",
+   "units": [
+    "science_g3下_12_u01",
+    "science_g3下_12_u02",
+    "science_g3下_12_u03",
+    "science_g3下_12_u04",
+    "science_g3下_12_u05",
+    "science_g3下_12_u06",
+    "science_g3下_12_u07"
+   ]
+  },
+  {
+   "id": "science_g4上_13",
+   "track": "science",
+   "grade": 4,
+   "semester": "上",
+   "edition": "",
+   "title": "四年级上册",
+   "units": [
+    "science_g4上_13_u01",
+    "science_g4上_13_u02",
+    "science_g4上_13_u03"
+   ]
+  },
+  {
+   "id": "science_g4上_14",
+   "track": "science",
+   "grade": 4,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学四年级上册",
+   "units": [
+    "science_g4上_14_u01",
+    "science_g4上_14_u02",
+    "science_g4上_14_u03",
+    "science_g4上_14_u04",
+    "science_g4上_14_u05",
+    "science_g4上_14_u06",
+    "science_g4上_14_u07"
+   ]
+  },
+  {
+   "id": "science_g4下_15",
+   "track": "science",
+   "grade": 4,
+   "semester": "下",
+   "edition": "",
+   "title": "四年级下册",
+   "units": [
+    "science_g4下_15_u01",
+    "science_g4下_15_u02",
+    "science_g4下_15_u03"
+   ]
+  },
+  {
+   "id": "science_g4下_16",
+   "track": "science",
+   "grade": 4,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学四年级下册",
+   "units": [
+    "science_g4下_16_u01",
+    "science_g4下_16_u02",
+    "science_g4下_16_u03",
+    "science_g4下_16_u04",
+    "science_g4下_16_u05",
+    "science_g4下_16_u06",
+    "science_g4下_16_u07"
+   ]
+  },
+  {
+   "id": "science_g5上_17",
+   "track": "science",
+   "grade": 5,
+   "semester": "上",
+   "edition": "",
+   "title": "五年级上册",
+   "units": [
+    "science_g5上_17_u01",
+    "science_g5上_17_u02",
+    "science_g5上_17_u03",
+    "science_g5上_17_u04"
+   ]
+  },
+  {
+   "id": "science_g5上_18",
+   "track": "science",
+   "grade": 5,
+   "semester": "上",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学五年级上册",
+   "units": [
+    "science_g5上_18_u01",
+    "science_g5上_18_u02",
+    "science_g5上_18_u03",
+    "science_g5上_18_u04",
+    "science_g5上_18_u05",
+    "science_g5上_18_u06",
+    "science_g5上_18_u07",
+    "science_g5上_18_u08"
+   ]
+  },
+  {
+   "id": "science_g5下_19",
+   "track": "science",
+   "grade": 5,
+   "semester": "下",
+   "edition": "",
+   "title": "五年级下册",
+   "units": [
+    "science_g5下_19_u01",
+    "science_g5下_19_u02",
+    "science_g5下_19_u03",
+    "science_g5下_19_u04"
+   ]
+  },
+  {
+   "id": "science_g5下_20",
+   "track": "science",
+   "grade": 5,
+   "semester": "下",
+   "edition": "（独立五四版）",
+   "title": "（五·四学制）·科学五年级下册",
+   "units": [
+    "science_g5下_20_u01",
+    "science_g5下_20_u02",
+    "science_g5下_20_u03",
+    "science_g5下_20_u04",
+    "science_g5下_20_u05",
+    "science_g5下_20_u06",
+    "science_g5下_20_u07",
+    "science_g5下_20_u08"
+   ]
+  },
+  {
+   "id": "science_g6上_21",
+   "track": "science",
+   "grade": 6,
+   "semester": "上",
+   "edition": "",
+   "title": "六年级上册",
+   "units": [
+    "science_g6上_21_u01",
+    "science_g6上_21_u02",
+    "science_g6上_21_u03",
+    "science_g6上_21_u04"
+   ]
+  },
+  {
+   "id": "science_g6下_22",
+   "track": "science",
+   "grade": 6,
+   "semester": "下",
+   "edition": "",
+   "title": "六年级下册",
+   "units": [
+    "science_g6下_22_u01",
+    "science_g6下_22_u02",
+    "science_g6下_22_u03",
+    "science_g6下_22_u04"
+   ]
+  }
+ ]
+}
